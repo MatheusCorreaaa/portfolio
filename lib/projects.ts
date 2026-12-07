@@ -160,7 +160,7 @@ export const PROJECTS: readonly Project[] = [
   },
   {
     id: "saldo-financas",
-    name: "Saldo",
+    name: "Accounts",
     repository: "saldo-financas",
     logo: "saldo-icon.svg",
     cover: "saldo-visao-geral.jpg",
@@ -168,8 +168,8 @@ export const PROJECTS: readonly Project[] = [
       {
         file: "saldo-visao-geral.jpg",
         alt: {
-          pt: "Visão geral do Saldo com indicadores de entradas, saídas e saldo, além dos gráficos de evolução mensal e gastos por categoria",
-          en: "Saldo overview showing income, expenses, and balance, along with monthly trends and spending by category",
+          pt: "Visão geral do Accounts com indicadores de entradas, saídas e saldo, além dos gráficos de evolução mensal e gastos por categoria",
+          en: "Accounts overview showing income, expenses, and balance, along with monthly trends and spending by category",
         },
       },
     ],
