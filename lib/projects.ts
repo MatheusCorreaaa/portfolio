@@ -162,6 +162,7 @@ export const PROJECTS: readonly Project[] = [
     id: "saldo-financas",
     name: "Accounts",
     repository: "saldo-financas",
+    site: "https://accounts-matheuscorrea.vercel.app/",
     logo: "saldo-icon.svg",
     cover: "saldo-visao-geral.jpg",
     images: [
