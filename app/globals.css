@@ -133,6 +133,7 @@ html[data-phase="ready"] .hero .cta{animation-delay:1.15s}
 
 #idiomas{scroll-margin-top:100px}
 .languages{list-style:none;margin:0;padding:0}
+.languages .profile-mark{border:0;background:none}
 
 .tl{position:relative;padding-left:28px;max-width:860px}
 .tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line2)}
