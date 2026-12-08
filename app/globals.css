@@ -131,6 +131,20 @@ html[data-phase="ready"] .hero .cta{animation-delay:1.15s}
 .edu h4{margin:0;font:500 15px var(--f-body);color:#fff}
 .edu small,.when{font:12px var(--f-mono);color:var(--mute)}
 
+#idiomas{scroll-margin-top:100px}
+.languages{
+  display:grid;
+  gap:12px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.language{display:flex;align-items:center;gap:14px;min-height:76px;padding:14px 16px;background:var(--panel)}
+.language-flag{display:block;flex:none;object-fit:contain;border-radius:2px}
+.language strong,.language small{display:block}
+.language strong{font:600 15px var(--f-body)}
+.language small{margin-top:4px;font:12px var(--f-mono);color:var(--mute)}
+
 .tl{position:relative;padding-left:28px;max-width:860px}
 .tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line2)}
 .tli{position:relative;padding:0 0 clamp(30px,4vw,48px)}

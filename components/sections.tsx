@@ -37,8 +37,25 @@ export function About() {
           ))}
         </Reveal>
         <Reveal>
-          <h3 className="sub">{t.languagesT}</h3>
-          <p>{t.languages}</p>
+          <h3 className="sub" id="idiomas">{t.languagesT}</h3>
+          <ul className="languages" aria-labelledby="idiomas">
+            {t.languages.map(([flag, language, level]) => (
+              <li className="language" key={flag}>
+                <Image
+                  className="language-flag"
+                  src={`/flags/${flag}.png`}
+                  alt=""
+                  width={38}
+                  height={26}
+                  unoptimized
+                />
+                <div>
+                  <strong>{language}</strong>
+                  <small>{level}</small>
+                </div>
+              </li>
+            ))}
+          </ul>
         </Reveal>
       </div>
     </section>

@@ -11,7 +11,7 @@ export interface Dict {
   eduT: string;
   edu: readonly (readonly [logo: "descomplica" | "alura", title: string, detail: string])[];
   languagesT: string;
-  languages: string;
+  languages: readonly (readonly [flag: "br" | "gb" | "es", language: string, level: string])[];
   expT: string;
   exp: readonly {
     r: string;
@@ -57,7 +57,11 @@ export const T: Record<Lang, Dict> = {
       ["alura", "Cursos complementares", "Alura · Angular, RxJS, Git, JavaScript e desenvolvimento web responsivo"],
     ],
     languagesT: "Idiomas",
-    languages: "Português nativo, inglês intermediário e espanhol intermediário.",
+    languages: [
+      ["br", "Português", "Nativo"],
+      ["gb", "Inglês", "Intermediário"],
+      ["es", "Espanhol", "Intermediário"],
+    ],
     expT: "Experiência",
     exp: [
       {
@@ -112,7 +116,11 @@ export const T: Record<Lang, Dict> = {
       ["alura", "Additional courses", "Alura · Angular, RxJS, Git, JavaScript, and responsive web development"],
     ],
     languagesT: "Languages",
-    languages: "Native Portuguese, intermediate English, and intermediate Spanish.",
+    languages: [
+      ["br", "Portuguese", "Native"],
+      ["gb", "English", "Intermediate"],
+      ["es", "Spanish", "Intermediate"],
+    ],
     expT: "Experience",
     exp: [
       {
