@@ -27,8 +27,8 @@ export function About() {
         </Reveal>
         <Reveal>
           {t.edu.map(([logo, title, detail]) => (
-            <div className="edu" key={logo}>
-              <Image className="edu-mark" src={`/brand/${logo}.png`} alt="" width={52} height={52} unoptimized />
+            <div className="profile-row" key={logo}>
+              <Image className="profile-mark" src={`/brand/${logo}.png`} alt="" width={52} height={52} unoptimized />
               <div>
                 <h4>{title}</h4>
                 <small>{detail}</small>
@@ -40,17 +40,12 @@ export function About() {
           <h3 className="sub" id="idiomas">{t.languagesT}</h3>
           <ul className="languages" aria-labelledby="idiomas">
             {t.languages.map(([flag, language, level]) => (
-              <li className="language" key={flag}>
-                <Image
-                  className="language-flag"
-                  src={`/flags/${flag}.png`}
-                  alt=""
-                  width={38}
-                  height={26}
-                  unoptimized
-                />
+              <li className="profile-row" key={flag}>
+                <span className="profile-mark">
+                  <Image src={`/flags/${flag}.png`} alt="" width={36} height={27} unoptimized />
+                </span>
                 <div>
-                  <strong>{language}</strong>
+                  <h4>{language}</h4>
                   <small>{level}</small>
                 </div>
               </li>
