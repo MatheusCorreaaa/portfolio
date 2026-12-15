@@ -205,6 +205,9 @@ html[data-phase="ready"] .hero .cta{animation-delay:1.15s}
 .dots{display:flex;justify-content:center;gap:8px;margin:16px 0 0}
 .dots button{width:7px;height:7px;border-radius:50%;background:var(--line2);transition:background .25s,transform .25s}
 .dots button[aria-current="true"]{background:var(--fg);transform:scale(1.25)}
+[data-project="saldo-financas"] .project-media{aspect-ratio:16/11}
+[data-project="saldo-financas"] .cb{top:auto;bottom:0;transform:none}
+[data-project="saldo-financas"] .dots{height:38px;align-items:center}
 .two{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);margin-top:clamp(40px,6vw,80px);position:relative;background:rgba(16,18,22,.6)}
 .two>div{padding:clamp(20px,3vw,34px)}
 .two>div+div{border-left:1px solid var(--line)}

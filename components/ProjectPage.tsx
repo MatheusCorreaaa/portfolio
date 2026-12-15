@@ -27,7 +27,7 @@ export default function ProjectPage({ project: p }: { project: Project }) {
 
   return (
     <>
-      <article className="pp">
+      <article className="pp" data-project={p.id}>
         <div className="wrap">
           <Link className="back" href="/#projetos">
             ← {t.back}

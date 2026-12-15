@@ -164,19 +164,26 @@ export const PROJECTS: readonly Project[] = [
     repository: "saldo-financas",
     site: "https://accounts-matheuscorrea.vercel.app/",
     logo: "saldo-icon.svg",
-    cover: "saldo-visao-geral.jpg",
+    cover: "accounts-visao-geral.png",
     images: [
       {
-        file: "saldo-visao-geral.jpg",
+        file: "accounts-visao-geral.png",
         alt: {
           pt: "Visão geral do Accounts com indicadores de entradas, saídas e saldo, além dos gráficos de evolução mensal e gastos por categoria",
           en: "Accounts overview showing income, expenses, and balance, along with monthly trends and spending by category",
         },
       },
+      {
+        file: "accounts-login.png",
+        alt: {
+          pt: "Tela de login do Accounts com campos de e-mail e senha e opções para recuperar a senha ou criar uma conta",
+          en: "Accounts sign-in screen with email and password fields and options to reset a password or create an account",
+        },
+      },
     ],
     tags: ["HTML", "CSS", "JavaScript"],
-    pt: { type: "Aplicação web", d: "Painel de finanças pessoais com extrato, orçamento, metas e recorrências. Os dados ficam no navegador." },
-    en: { type: "Web app", d: "A personal finance dashboard with transactions, budgets, goals, and recurring entries. Data stays in the browser." },
+    pt: { type: "Aplicação web", d: "Painel de finanças pessoais com saldo mensal, gastos por categoria e metas de poupança. Cada conta salva seus dados no Supabase." },
+    en: { type: "Web app", d: "A personal finance dashboard with monthly balances, spending by category, and savings goals. Each account’s data is stored in Supabase." },
   },
   {
     id: "buscante-livros",
